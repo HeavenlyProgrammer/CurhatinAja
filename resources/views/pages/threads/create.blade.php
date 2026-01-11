@@ -17,7 +17,7 @@
                     <x-heroicon-s-chevron-right class="w-5 h-5" />
                 </span>
         
-                <a href="#" class="text-yellow-500 dark:text-gray-200 ">
+                <a href="#" class="text-red-500 dark:text-gray-200 ">
                     Buat Postingan
                 </a>  
             </div>

@@ -68,10 +68,10 @@ Route::group(['prefix' => 'dashboard', 'as' => 'dashboard.'], function () {
 });
 
 // Profile
-Route::get('profile/user/{user:username}', [ProfileController::class, 'show'])->name('profile');
+Route::get('profile/user/{user:id}', [ProfileController::class, 'show'])->name('profile');
 
 // Follows
-Route::post('profile/user/{user:username}/follow', [FollowController::class, 'store'])->name('follow');
+Route::post('profile/user/{user:id}/follow', [FollowController::class, 'store'])->name('follow');
 
 Route::get('dashboard/users', [PageController::class, 'users'])->name('users');
 

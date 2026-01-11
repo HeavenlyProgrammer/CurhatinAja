@@ -7,7 +7,7 @@
                 <!-- Logo -->
                 <div class="flex items-center flex-shrink-0">
                     <a href="{{ route('threads.index') }}">
-                        <x-logos.main class="block w-auto h-10" />
+                        <x-logos.main class="block w-auto h-14" />
                     </a>
                 </div>
 
@@ -17,10 +17,10 @@
             <form class="flex w-8/12 ml-5" id="searchForm" action="{{ route('search') }}" action="POST">
                 <div class="flex items-center flex-grow ">             
                     {{-- Route/Http : route('search', 1) --}}             
-                    <button id="searchButton" class="p-2 text-white bg-yellow-400 border rounded-l focus:outline-none hover:bg-yellow-500">
+                    <button id="searchButton" class="p-2 text-white bg-red-400 border rounded-l focus:outline-none hover:bg-red-500">
                         <x-heroicon-o-search class="w-6 h-6" />
                     </button>
-                    <input type="search" name="search" id="" class="w-full border-none rounded-r shadow-inner bg-yellow-50 focus:ring-yellow-200" placeholder="Cari Topik">
+                    <input type="search" name="search" id="" class="w-full border-none rounded-r shadow-inner bg-red-50 focus:ring-red-200" placeholder="Cari Topik">
                 </div>
          </form>
 

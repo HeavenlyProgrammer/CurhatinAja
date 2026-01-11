@@ -7,7 +7,12 @@
         {{-- Content --}}
         <div class="col-span-6 space-y-4">
             <div class="col-span-1 mb-1">
-                <x-user.avatar :user="$thread->author()" />
+                @php($author = $thread->author())
+
+                @if($author)
+                    <x-user.avatar :user="$author" />
+                @endif
+
             </div>
 
             <a href="{{ route('threads.show', [$thread->category->slug(), $thread->slug()]) }}" class="space-y-2">

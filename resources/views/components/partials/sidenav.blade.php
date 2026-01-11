@@ -3,7 +3,7 @@
     <div class="p-4 space-y-4 bg-white shadow rounded-lg">
         <div class=" pb-4 border-b">
             {{-- Start Discusson Button --}}
-            <a href="{{ route('threads.create') }}" class="inline-flex items-center px-4 py-2 text-xs font-semibold tracking-widest text-white uppercase transition bg-yellow-500 border border-transparent rounded hover:bg-yellow-400 active:bg-yellow-600 focus:outline-none focus:border-gray-900 focus:ring focus:ring-gray-300 disabled:opacity-25" }}>
+            <a href="{{ route('threads.create') }}" class="inline-flex items-center px-4 py-2 text-xs font-semibold tracking-widest text-white uppercase transition bg-red-500 border border-transparent rounded hover:bg-red-400 active:bg-red-600 focus:outline-none focus:border-gray-900 focus:ring focus:ring-gray-300 disabled:opacity-25" }}>
                 {{ __('Buat diskusi baru') }}
             </a>
 

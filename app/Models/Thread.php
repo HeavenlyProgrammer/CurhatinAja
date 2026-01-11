@@ -88,6 +88,8 @@ class Thread extends Model implements ReplyAble, SubscriptionAble, Viewable
         parent::delete();
     }
 
+    
+
     public function scopeForTag(Builder $query, string $tag): Builder
     {
         return $query->whereHas('tagsRelation', function ($query) use ($tag) {

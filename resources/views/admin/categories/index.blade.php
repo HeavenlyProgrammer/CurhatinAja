@@ -46,7 +46,7 @@
                             </x-table.data>
                             <x-table.data>
                                 <div class="flex justify-center space-x-4">
-                                    <a href="{{ route('admin.categories.edit', $category) }}" class="text-yellow-400">
+                                    <a href="{{ route('admin.categories.edit', $category) }}" class="text-red-400">
                                         <x-zondicon-edit-pencil class="w-5 h-5" />
                                     </a>
                                     <a href="{{ route('admin.categories.delete', $category->slug) }}">

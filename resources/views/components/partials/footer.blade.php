@@ -1,8 +1,10 @@
 <footer class="p-4 bg-gray-700">
-    <div class="text-white  ">
+    <div class="text-white flex justify-between items-center">
         <span>
-            Forumly &copy Copyright 2022
+            Curhatin.id &copy Copyright 2026 
         </span>
+
+        <a  class="flex justify-end" href="https://itpln.ac.id/">INSTITUT TEKNOLOGI PLN</a>
     </div>
 </footer>
 

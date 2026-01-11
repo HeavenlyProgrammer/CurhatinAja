@@ -23,7 +23,7 @@
                     <x-heroicon-s-chevron-right class="w-5 h-5" />
                 </span>
 
-                <span class=" text-yellow-500 dark:text-gray-300">
+                <span class=" text-red-500 dark:text-gray-300">
                     Edit
                 </span>
             </div>
