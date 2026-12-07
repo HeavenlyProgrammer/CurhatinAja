@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/HeavenlyProgrammer/CurhatinAja" target="_blank"><img src="public/img/logo/logo-gw.png" width="400"></a></p>
+<p align="center"><a href="https://github.com/HeavenlyProgrammer/CurhatinAja" target="_blank"><img src="public/img/logo/logo.svg" width="400"></a></p>
 
 
 ## Tentang CurhatinAja
@@ -34,8 +34,33 @@ CurhatinAja adalah platform berbagi cerita dan diskusi online berbasis web yang 
 
 
 ### Instalasi
-
-
 1. Clone repo
    ```sh
    git clone [https://github.com/HeavenlyProgrammer/CurhatinAja.git](https://github.com/HeavenlyProgrammer/CurhatinAja.git)
+Install dependensi Laravel
+
+Bash
+composer install
+Copy file .env.example menjadi .env, lalu sesuaikan konfigurasi database:
+
+Cuplikan kode
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=curhatinaja
+DB_USERNAME=root
+DB_PASSWORD=
+Buka terminal lalu jalankan perintah ini untuk melakukan key generate:
+
+Bash
+php artisan key:generate
+Jalankan migrasi dan seeder database:
+
+Bash
+php artisan migrate:fresh --seed
+Jalankan server lokal:
+
+Bash
+php artisan serve
+
+Klik tombol **Copy** di pojok kanan atas kotak kode di atas, lalu tempel langsung ke file `README.md` di VS Code atau editor GitHub.
