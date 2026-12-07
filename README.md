@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/HeavenlyProgrammer/CurhatinAja" target="_blank"><img src="public/img/logo/logo-gw" width="400"></a></p>
+<p align="center"><a href="https://github.com/HeavenlyProgrammer/CurhatinAja" target="_blank"><img src="public/img/logo/logo-gw.png" width="400"></a></p>
 
 
 ## Tentang CurhatinAja
